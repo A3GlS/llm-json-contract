@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-json-contract"
+version = "0.1.0"
+description = "Check saved LLM responses against an offline JSON Schema contract."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["jsonschema==4.26.0", "referencing==0.37.0"]
+
+[project.urls]
+Repository = "https://github.com/henrivalle/llm-json-contract"
+Issues = "https://github.com/henrivalle/llm-json-contract/issues"
+
+[project.scripts]
+llm-json-contract = "llm_json_contract:main"
+
+[tool.setuptools]
+py-modules = ["llm_json_contract"]
